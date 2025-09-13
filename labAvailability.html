@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Time Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: rgba(16, 233, 117, 0.567);
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: #343a40;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin: 20px auto;
+            background-color: #b9cecc;
+            border: 2px solid #dee2e6;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        th,
+        td {
+            border: 1px solid #dee2e6;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            color: #343a40;
+        }
+
+        .highlight {
+            background-color: #f8f9fa;
+        }
+
+        .special {
+            background-color: #f0f0f0;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>TIME TABLE</h1>
+    <table>
+        <tr>
+            <th>Day/Period</th>
+            <th>I<br>10:15-11:15</th>
+            <th>II<br>11:15-12:15</th>
+            <th>III<br>12:15-01:15</th>
+            <th>01:15-02:00</th>
+            <th>IV<br>02:00-03:00</th>
+            <th>V<br>03:00-04:00</th>
+            <th>VI<br>04:00-05:00</th>
+        </tr>
+        <tr>
+            <td class="highlight"><b>Monday</b></td>
+            <td>Available</td>
+            <td colspan="2" class="special">SE(DS-A1) Lab</td>
+            <td rowspan="6" class="special"><b>LUNCH</b></td>
+            <td colspan="2" class="special">TE(Mini-A3) Lab</td>
+            <td>Available</td>
+        </tr>
+        <tr>
+            <td class="highlight"><b>Tuesday</b></td>
+            <td colspan="2" class="special">SE(DS-A2) Lab</td>
+            <td>Available</td>
+            <td colspan="3" class="special">Available</td>
+        </tr>
+        <tr>
+            <td class="highlight"><b>Wednesday</b></td>
+            <td colspan="2" class="special">SE(OOPJ-B1) Lab</td>
+            <td>Available</td>
+            <td colspan="2" class="special">TE(Mini-B1) Lab</td>
+            <td>Available</td>
+        </tr>
+        <tr>
+            <td class="highlight"><b>Thursday</b></td>
+            <td>Available</td>
+            <td colspan="2" class="special">TE(Mini-B2) Lab</td>
+            <td colspan="2" class="special">SE(DS-A4) Lab</td>
+            <td>Available</td>
+        </tr>
+        <tr>
+            <td class="highlight"><b>Friday</b></td>
+            <td>Available</td>
+            <td colspan="2" class="special">TE(Mini-A1) Lab</td>
+            <td colspan="2" class="special">TE(Mini-B3) Lab</td>
+            <td>Available</td>
+            
+        </tr>
+        <tr>
+            <td class="highlight"><b>Saturday</b></td>
+            <td>Available</td>
+            <td colspan="2" class="special">TE(Mini-A2) Lab</td>
+            <td colspan="2" class="special">TE(Mini-B4) Lab</td>
+            <td>Che</td>
+           
+        </tr>
+    </table>
+</body>
+
+</html>
